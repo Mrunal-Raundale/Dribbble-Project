@@ -1,0 +1,271 @@
+@font-face {
+    font-family: stylish;
+    src: url(./Mona-Sans-870dff5a10221ba7d01cc47eca10d0b2f911bd4196bb941985490bd8c7363cd9.woff2);
+}
+
+*{
+    font-family: stylish;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,body{
+  height: 100%;
+  width: 100%;
+}
+
+main{
+    height: 100%;
+    width: 100%;
+
+}
+
+#nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 40px;
+    
+}
+
+#leftnav{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    img{
+        cursor: pointer;
+        width: 90px;
+        margin-right: 20px;
+    }
+    h4{
+        cursor: pointer;
+        transition: all ease 0.3s;
+        font-weight: 500;
+    }
+}
+
+#leftnav h4:hover{
+    color: rgb(86, 86, 86);
+}
+
+#rightnav{
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 20px;
+    
+}
+#navlogin{
+        padding: 15px 20px;
+        border-radius: 25px;
+        background-color: black;
+        color: white;
+        cursor: pointer;
+        transition: all ease 0.2s;
+}
+
+#navlogin:hover {
+    background-color: rgb(70, 70, 70);
+}
+
+#navsignup{
+    cursor: pointer;
+    transition: all ease 0.2s;
+}
+
+#navsignup:hover {
+    color: rgb(86, 86, 86);
+}
+#frontpage{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 72px;
+}
+
+#leftfrontpage{
+    /* background-color: aqua; */
+    height: 500px;
+    width: 45%;
+    padding: 20px 0px;
+    h1{
+        font-size: 50px;
+        font-weight: 700;
+    }
+    h2{
+        font-weight: 400;
+        font-size: 16px;
+        padding: 15px 0px;
+    }
+}
+
+#rightfrontpage{
+    width: 45%;
+    
+    
+}
+
+#rightfrontpage video{
+    object-fit: cover;
+    width: 100%;
+    border-radius: 25px;
+}
+
+.btns{
+    display: flex;
+    gap: 20px;
+
+}
+
+.btns h4{
+    font-size: 14px;
+    padding: 12px 20px;
+    border-radius: 20px;
+    font-weight: 600;
+    margin-top: 40px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: all ease 0.2s;
+}
+#btnsbtn2:hover,#btnsbtn3:hover{
+    background-color: rgba(0, 0, 0, 0.164);
+}
+
+
+#shots{
+    background-color: #3a3546;
+    color: white;
+}
+
+.ri-image-line{
+    margin-right: 5px;
+    color: #FFFFFF;
+    font-weight: 100;
+}
+
+.ri-group-line,.ri-article-line{
+    margin-right: 5px;
+    font-weight: 100;
+}
+
+.searchbar{
+    display: flex;
+    position: relative;
+}
+
+.searchbar input{
+    border-style: solid;
+    outline: none;
+    width: 100%;
+    border-radius: 40px;
+    padding: 20px 10px;
+    padding-left: 20px;
+    background-color: #f3f3f6;
+    border-color: #f3f3f6;
+    transition: all ease 0.2s;
+}
+
+.searchbar input:hover{
+    background-color: #fff;
+}
+
+.ri-search-line{
+    border-radius: 50%;
+    font-size: 20px;
+    margin-right: 10px;
+    padding: 10px 10px;
+    cursor: pointer;
+    color: #f3f3f6;
+    background-color: #ea4c89;
+    position: absolute;
+    right: 0px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+ .popular{
+    margin: 20px 10px;
+    font-size: 13px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+ }
+
+ .popular h3{
+    font-size: 13px;
+    font-weight: 500;
+ }
+
+ .popular h4{
+    font-weight: 300;
+    font-size: 13px;
+    border: solid 2px;
+    border-color: #e3e3e4;
+    border-radius: 20px;
+    padding: 5px 15px;
+    cursor: pointer;
+    transition: all ease 0.2s;
+ }
+
+ .popular h4:hover{
+    background-color: #f3f3f6;
+ }
+
+ #transitioneffect{
+    padding: 20px 72px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+ }
+ .card{
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    width: 300px;
+    height: 220px;
+    cursor: pointer;
+ }
+ .card img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+ }
+
+ .bottom{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: linear-gradient(transparent, rgb(0, 0, 0));
+    position: absolute;
+    height: 40%;
+    width: 100%;
+    bottom: -40%;
+    transition: all ease 0.3s;
+ }
+ .bottom h4{
+    color: white;
+ }
+ .bottom .ri-heart-line{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 30px;
+    width: 30px;
+    border-radius: 50px;
+    background-color: white;
+    cursor: pointer;
+    transition: all ease 0.2s;
+ }
+ .bottom .ri-heart-line:hover{
+    color: rgb(164, 164, 164);
+ }
+
+ .card:hover .bottom{
+    bottom: 0%;
+ }
+
+ #transitioneffect{
+    display: flex;
+    justify-content: center;
+ }
